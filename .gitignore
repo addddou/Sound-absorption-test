@@ -1,0 +1,22 @@
+# Local build outputs
+/builds/
+
+# Local archives and backups that are too large for normal GitHub pushes
+*.7z
+*.zip
+*.rar
+备份*/
+数据备份/
+
+# LabVIEW user/session state
+*.aliases
+*.lvlps
+*.lps
+
+# Codex/local automation metadata
+.codex/
+.agents/
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
